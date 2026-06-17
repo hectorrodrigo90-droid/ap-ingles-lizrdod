@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0E1420" />
+  <title>Liz &amp; Rod Learning System</title>
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="icon" href="/icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div id="pin-overlay" class="welcome-overlay">
+    <div class="welcome-card">
+      <p class="welcome-mark">L&nbsp;·&nbsp;R</p>
+      <p class="welcome-text" style="font-size:18px;">Solo para Lizabeth y Rodrigo</p>
+      <input id="pin-input" class="text-input" type="password" inputmode="numeric" placeholder="PIN" style="text-align:center; margin-bottom:14px; width:160px;" />
+      <div>
+        <button id="pin-submit" class="btn-primary">Entrar</button>
+      </div>
+      <p class="task-feedback incorrect" id="pin-error" style="min-height:18px; margin-top:10px;"></p>
+    </div>
+  </div>
+
+  <div id="welcome-overlay" class="welcome-overlay hidden">
+    <div class="welcome-card">
+      <p class="welcome-mark">L&nbsp;·&nbsp;R</p>
+      <p class="welcome-text" id="welcome-text">Hecho con cariño, solo para ti.</p>
+      <button id="welcome-dismiss" class="btn-primary">Empezar</button>
+    </div>
+  </div>
+
+  <div class="app">
+    <header class="app-header">
+      <span class="brand">L·R</span>
+      <button id="header-meta" class="header-meta" type="button">Nivel: principiante</button>
+    </header>
+
+    <main class="chat" id="chat" aria-live="polite"></main>
+
+    <div class="quick-actions" id="quick-actions">
+      <button class="chip" data-action="review">Repasar</button>
+      <button class="chip" data-action="exercise">Ejercicio</button>
+      <button class="chip" data-action="roleplay">Roleplay</button>
+    </div>
+
+    <footer class="dock">
+      <button id="attach-btn" class="mic-btn" type="button" aria-label="Adjuntar foto">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h4" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="9" cy="10" r="2"/>
+          <path d="M21 9v-4a2 2 0 00-2-2h-4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M3 17l5-5 4 4 3-3 6 6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+      <input id="attach-input" type="file" accept="image/*" capture="environment" style="display:none" />
+      <button id="mic-btn" class="mic-btn" type="button" aria-label="Hablar en inglés">
+        <span class="mic-dot"></span>
+      </button>
+      <input
+        id="text-input"
+        class="text-input"
+        type="text"
+        placeholder="Escribe en inglés…"
+        autocomplete="off"
+      />
+      <button id="send-btn" class="send-btn" type="button" aria-label="Enviar">↑</button>
+    </footer>
+  </div>
+
+  <script src="/js/db.js"></script>
+  <script src="/js/srs.js"></script>
+  <script src="/js/speech.js"></script>
+  <script src="/js/ai.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>

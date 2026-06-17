@@ -1,0 +1,17 @@
+{
+  "name": "liz-rod-learning-system",
+  "version": "1.0.0",
+  "description": "Backend privado del tutor de inglés Liz & Rod Learning System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "dotenv": "^16.4.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
